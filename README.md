@@ -40,18 +40,39 @@ Estou iniciando minha jornada no mundo da programação, explorando novas tecnol
 
 ---
 
-### 📌 Meus projetos
+
+### 📂 Meus projetos
+
+Projetos que desenvolvi ao longo da minha jornada na programação, colocando em prática meus conhecimentos e aprendendo novas tecnologias.
 
 <div align="center">
 
-| Projeto | Descrição |
-|:---|:---|
-| Em breve ♡ | Novos projetos serão adicionados aqui. |
-| Em desenvolvimento | Aprendizados e experiências. |
+<a href="https://github.com/anasigole-jpg/todo-api-anavitoria">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=todo-api-anavitoria&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
+
+<a href="https://github.com/anasigole-jpg/programacao-backend">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=programacao-backend&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
+
+<a href="https://github.com/anasigole-jpg/Perfil-Profissional">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=Perfil-Profissional&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
+
+<a href="https://github.com/anasigole-jpg/technova-solutions">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=technova-solutions&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
+
+<a href="https://github.com/anasigole-jpg/meu-ecommerce">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=meu-ecommerce&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
+
+<a href="https://github.com/anasigole-jpg/sistemas-de-notas">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=sistemas-de-notas&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+</a>
 
 </div>
 
----
 
 ### 📊 Estatísticas do GitHub
 
