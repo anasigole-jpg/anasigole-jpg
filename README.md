@@ -71,8 +71,8 @@ Projetos que desenvolvi ao longo da minha jornada na programação, colocando em
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=sistemas-de-notas&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
 </a>
 
-<a href="[https://github.com/anasigole-jpg/Anavitoria_Napolisigole_techMart.git]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=sistemas-de-notas&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
+<a href="https://github.com/anasigole-jpg/Anavitoria_Napolisigole_techMart.git">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=anasigole-jpg&repo=Anavitoria_Napolisigole_techMart&bg_color=171416&title_color=C58A9C&text_color=E5DDE0&icon_color=B77A8D&hide_border=true" />
 </a>
 
 
